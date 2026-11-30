@@ -1,0 +1,1 @@
+{ "name": "model-router", "version": "0.1.0", "description": "Picks the cheapest model that fits each prompt (haiku / sonnet / opus)", "license": "MIT", "types": "./types/index.d.ts" }

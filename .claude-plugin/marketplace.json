@@ -1,0 +1,8 @@
+{
+  "name": "arja-mods",
+  "owner": { "name": "Arja" },
+  "plugins": [
+    { "name": "model-router", "source": "./model-router", "description": "Picks the cheapest model that fits each prompt (haiku / sonnet / opus)" },
+    { "name": "token-bar", "source": "./token-bar", "description": "Live context and plan-limit bars above the prompt, with a phone layout" }
+  ]
+}

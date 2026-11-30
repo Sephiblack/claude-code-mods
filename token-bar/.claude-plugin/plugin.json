@@ -1,0 +1,1 @@
+{ "name": "token-bar", "version": "0.3.0", "description": "Live bars for context window and plan limits above the prompt", "license": "MIT", "author": { "name": "Arja" }, "types": "./types/index.d.ts" }
