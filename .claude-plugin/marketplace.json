@@ -1,8 +1,23 @@
 {
   "name": "arja-mods",
-  "owner": { "name": "Arja" },
+  "owner": {
+    "name": "Arja"
+  },
   "plugins": [
-    { "name": "model-router", "source": "./model-router", "description": "Picks the cheapest model that fits each prompt (haiku / sonnet / opus)" },
-    { "name": "token-bar", "source": "./token-bar", "description": "Live context and plan-limit bars above the prompt, with a phone layout" }
+    {
+      "name": "model-router",
+      "source": "./model-router",
+      "description": "Picks the cheapest model that fits each prompt (haiku / sonnet / opus)"
+    },
+    {
+      "name": "token-bar",
+      "source": "./token-bar",
+      "description": "Live context and plan-limit bars above the prompt, with a phone layout"
+    },
+    {
+      "name": "my-dashboard",
+      "source": "./my-dashboard",
+      "description": "Pane beside the chat with your to-dos, emails to answer and today's meetings"
+    }
   ]
 }

@@ -1,0 +1,1 @@
+{ "name": "my-dashboard", "version": "0.1.0", "description": "Pane beside the chat with your to-dos, emails to answer and today's meetings", "license": "MIT", "author": { "name": "Arja" }, "types": "./types/index.d.ts" }
